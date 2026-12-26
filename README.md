@@ -1,7 +1,12 @@
 # Gabriel Kemmer
 
-**Systems Architect · Cybersecurity Engineer · Technical Founder**  
-📍 Porto, Portugal · 🌐 [yousecure.io](https://yousecure.io) · 𝕏 [@Gabriel_kemmer9](https://x.com/Gabriel_kemmer9) · 💼 [LinkedIn](https://www.linkedin.com/in/gabriel-kemmer-6b818696/)
+**Principal Systems Performance & Kernel Security Architect · Founder & CTO at [You Secure](https://yousecure.io)**
+
+- Extreme Linux performance optimization, low-latency bare-metal KVM/NVMe clusters & IX.br networking (`~6.6ms` SP)
+- Deterministic kernel-level cybersecurity (`eBPF/XDP` nanosecond exploit mitigation — [You Secure Shield](https://yousecure.io/you-secure-shield))
+- Passwordless cryptographic research (Springer Nature / UNICAMP) · Former Brazilian Marine Corps (Electronic Warfare) · École 42 (Porto & Rio)
+
+Website: [gabrielkemmer.com](https://gabrielkemmer.com) · Author & Benchmarks: [yousecure.io/autor/gabriel-kemmer](https://yousecure.io/autor/gabriel-kemmer) · 📍 Porto, Portugal · 𝕏 [@Gabriel_kemmer9](https://x.com/Gabriel_kemmer9) · 💼 [LinkedIn](https://www.linkedin.com/in/gabriel-kemmer-6b818696/)
 
 ---
 
