@@ -8,6 +8,10 @@
 
 Website: [gabrielkemmer.com](https://gabrielkemmer.com) · Author & Benchmarks: [yousecure.io/autor/gabriel-kemmer](https://yousecure.io/autor/gabriel-kemmer) · 📍 Porto, Portugal · 𝕏 [@Gabriel_kemmer9](https://x.com/Gabriel_kemmer9) · 💼 [LinkedIn](https://www.linkedin.com/in/gabriel-kemmer-6b818696/)
 
+### Featured Research & Scientific Publications (ORCID: [0009-0005-1701-2985](https://orcid.org/0009-0005-1701-2985))
+- **You Secure Shield (2026, 18-Page Springer LNCS Technical Paper):** *You Secure Shield: A Deterministic eBPF and XDP Kernel-Level Architecture for Zero-Restart Exploit Containment and Credential Protection in Multi-Tenant Linux Clouds* (34 ns/pkt XDP, +41.2 ns `openat()`, 1.174 ms HTTP vs. 2.602 ms L7 WAF proxy, 8.20 MB fixed BPF RAM, Ed25519 Zero-Restart, Zero-Code-Change Phantom Token Broker). [Download PDF](https://yousecure.io/static/papers/YouSecure_Shield_Deterministic_eBPF_XDP_2026.pdf) | [Technical Overview](https://yousecure.io/blog/you-secure-shield-defesa-deterministica-kernel-linux-ebpf-xdp)
+- **Springer Nature / FEEC-UNICAMP (BTSym'24, 2024):** *You Secure: Passwordless Authentication* (Iano, Y., Lima, L., Kemmer, G.). [Download PDF](https://lcv.fee.unicamp.br/wp-content/images/BTSym24_Brasil/papers/BTSym2024_053.pdf)
+
 ---
 
 ### Engineering Philosophy
